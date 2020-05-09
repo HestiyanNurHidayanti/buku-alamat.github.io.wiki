@@ -1,3 +1,23 @@
+Menggunakan Angular CLI version 9.1.0.
+
+Development Server
+Jalankan ng serve untuk memanggil aplikasi. Buka browser untuk membuka alamat http://localhost:4200/ . Aplikasi tersebut akan otomatis membaharui jika sudah mengubah isi file.
+
+Code scaffolding
+Jalankan ng menghasilkan komponen-nama komponen untuk menghasilkan komponen baru. Anda juga dapat menggunakan ng generate directive | pipe | service | class | guard | interface | enum | module.
+
+Build
+Jalankan ng build untuk membuat project. Build akan disimpan di direktori / dist. Gunakan bendera --prod untuk membangun produksi.
+
+Running unit tests
+Jalankan tes ng untuk menjalankan tes unit melalui Karma.
+
+Running end-to-end tests
+Jalankan ng e2e untuk menjalankan tes ujung ke ujung melalui Protactor.
+
+Further Help
+Untuk mendapatkan bantuan lebih lanjut tentang CLI Angular gunakan bantuan ng atau lihat Angular CLI README
+
 Langkah-langkah pembuatan Buku Alamat:
 1. Membuat project baru Angular dilakukan menggunakan command line (cmd) NodeJs jika menggunakan Windows. tuliskan perintah berikut : ng new buku-alamat
 2. Akan muncul output "Would you like to add Angular routing? (y/N)" jawab dengan mengetik "y"
@@ -34,7 +54,7 @@ Langkah-langkah pembuatan Buku Alamat:
 ![image](https://user-images.githubusercontent.com/62319661/79251935-0e247880-7eab-11ea-986d-68242bef94e8.png)
 14. selanjutnya membuat database. Untuk melakukan hal ini, buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat.
 ![image](https://user-images.githubusercontent.com/62319661/79252429-c94d1180-7eab-11ea-9cfe-39694eaabc2f.png)
-15. Buatlah **CONTOH** data sample dengan mengeksekusi kode sql berikut ini: INSERT INTO `alamat` (`id`, `nama`, `hp`, `email`, `alamat`, `kota`, `provinsi`,`kodepos`) VALUES (NULL, 'Syarafina', '082325435347', 'ara@gmail.com', 'sorosutan', 'Yogyakarta', 'DIYogyakarta','55162');
+15. Berikut **CONTOH DATA TEMAN SAYA** sample dengan mengeksekusi kode sql berikut ini: INSERT INTO `alamat` (`id`, `nama`, `hp`, `email`, `alamat`, `kota`, `provinsi`,`kodepos`) VALUES (NULL, 'Syarafina', '082325435347', 'ara@gmail.com', 'sorosutan', 'Yogyakarta', 'DIYogyakarta','55162');
 16. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah berikut ini: ng build --base-href ./
 ![image](https://user-images.githubusercontent.com/62319661/79257196-7f682980-7eb3-11ea-8781-d4ccb317f665.png)
 17. Perintah tersebut akan menciptakan folder dist pada proyek Angular. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat localhost/buku-alamat.
